@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="banner.svg" alt="Secure Bank ATM Simulation - C Programming Mini Hackathon" width="100%" />
+</p>
 # Secure Bank ATM Simulation — C Programming Mini Hackathon
 
 ## Project Title and Problem Statement
